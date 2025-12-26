@@ -1,0 +1,5 @@
+GrNo: 109
+Name: Athuliya Benny
+Amount Paid: 12000
+Due Fees: 12000
+Total Fees: 24000

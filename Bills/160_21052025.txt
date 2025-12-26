@@ -1,0 +1,5 @@
+GrNo: 160
+Name:  teju9898989
+Amount Paid: 4500
+Due Fees: 20500
+Total Fees: 25000

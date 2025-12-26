@@ -1,0 +1,5 @@
+GrNo: 123
+Name: Guru GM
+Amount Paid: 5875
+Due Fees: 17625
+Total Fees: 23500

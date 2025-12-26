@@ -1,0 +1,5 @@
+GrNo: 101
+Name: Aditya Padiyara
+Amount Paid: 9000
+Due Fees: 16000
+Total Fees: 25000

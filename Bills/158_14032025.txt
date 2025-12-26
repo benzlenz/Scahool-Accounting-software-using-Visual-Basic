@@ -1,0 +1,5 @@
+GrNo: 158
+Name: Vikash Singh
+Amount Paid: 6250
+Due Fees: 18750
+Total Fees: 25000

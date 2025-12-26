@@ -1,0 +1,5 @@
+GrNo: 153
+Name: Sarath
+Amount Paid: 11000
+Due Fees: 11000
+Total Fees: 22000

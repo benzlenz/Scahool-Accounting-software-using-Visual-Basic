@@ -1,0 +1,5 @@
+GrNo: 108
+Name: Arvind S
+Amount Paid: 4500
+Due Fees: 20000
+Total Fees: 24500

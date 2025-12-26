@@ -1,0 +1,5 @@
+GrNo: 120
+Name: Diya Nayanwgali
+Amount Paid: 9000
+Due Fees: 14500
+Total Fees: 23500

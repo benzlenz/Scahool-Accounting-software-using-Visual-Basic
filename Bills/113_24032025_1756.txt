@@ -1,0 +1,15 @@
+-------------------
+ Blessing School Fee 
+ Management System 
+-------------------
+Date: 24-03-2025
+Time: 17:56
+...................
+GrNo: 113
+Name: Bhavya V
+Amount Paid: 12000
+Due Fees: 12000
+Total Fees: 24000
+...................
+---THANK_YOU---
+...................

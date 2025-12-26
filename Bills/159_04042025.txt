@@ -1,0 +1,5 @@
+GrNo: 159
+Name: OP
+Amount Paid: 6250
+Due Fees: 18750
+Total Fees: 25000

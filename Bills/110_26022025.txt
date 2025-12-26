@@ -1,0 +1,5 @@
+GrNo: 110
+Name: BR Sahana
+Amount Paid: 6000
+Due Fees: 18000
+Total Fees: 24000

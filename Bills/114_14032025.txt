@@ -1,0 +1,5 @@
+GrNo: 114
+Name: Bhumija
+Amount Paid: 3500
+Due Fees: 20500
+Total Fees: 24000

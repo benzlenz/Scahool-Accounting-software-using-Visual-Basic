@@ -1,0 +1,5 @@
+GrNo: 151
+Name: Sam Benjamin
+Amount Paid: 16500
+Due Fees: 5500
+Total Fees: 22000

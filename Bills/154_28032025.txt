@@ -1,0 +1,5 @@
+GrNo: 154
+Name: Seema
+Amount Paid: 5500
+Due Fees: 16500
+Total Fees: 22000

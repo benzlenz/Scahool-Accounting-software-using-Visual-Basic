@@ -1,0 +1,5 @@
+GrNo: 102
+Name: Adriano
+Amount Paid: 13500
+Due Fees: 11500
+Total Fees: 25000
